@@ -1,0 +1,27 @@
+[project]
+name = "package-inventory-audit"
+version = "0.1.0"
+description = "Create timestamped snapshots of packages installed through common macOS package managers."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+  { name = "symarroun" }
+]
+scripts = { package-inventory-audit = "package_inventory_report:main" }
+keywords = ["macos", "homebrew", "npm", "pip", "inventory", "audit", "snapshot"]
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: MacOS",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Topic :: System :: Systems Administration",
+  "Topic :: Utilities"
+]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["package_inventory_report"]

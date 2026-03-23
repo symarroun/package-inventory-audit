@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+snapshots_v1/
+!snapshots_v1/.gitkeep
